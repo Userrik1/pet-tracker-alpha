@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.app-header {
+  background: #2f80ed;
+  color: white;
+  padding: 20px;
+}
+
+.subtitle {
+  opacity: 0.9;
+}
+
+.app-main {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+.panel {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 50%;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form input, .form textarea {
+  width: 100%;
+  padding: 6px;
+}
+
+button {
+  padding: 8px 12px;
+  background: #2f80ed;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+  color: #555;
+}
